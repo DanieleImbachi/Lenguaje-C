@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+void intercambiar(int *x, int *y){
+int temp=*x;
+*x=*y;
+*y=temp;
+
+int main(int argc, char *argv[]{
+int a = 2;
+int b = 3;
+printf("a=%d\n", a);
+printf("b=%d\n", b);
+printf("\n");
+printf("Se intercambian\n");
+printf("\n");
+intercambiar(&a, &b);
+printf("a=%d\n", a);
+printf("b=%d\n", b);
+return 0;
+}
